@@ -1,0 +1,34 @@
+{
+  "protocols": [
+    {
+      "id": "E1",
+      "title": "School meals study",
+      "participants": 120,
+      "vulnerable": true,
+      "consent": "documented",
+      "dataSensitivity": "medium",
+      "anonymized": true,
+      "intervention": "survey",
+      "risk": "minimal",
+      "documentsReady": 7,
+      "documentsTotal": 8,
+      "dataRetentionYears": 5,
+      "sharingExternal": false
+    },
+    {
+      "id": "E2",
+      "title": "Anonymous poll",
+      "participants": 500,
+      "vulnerable": false,
+      "consent": "waived",
+      "dataSensitivity": "low",
+      "anonymized": true,
+      "intervention": "survey",
+      "risk": "minimal",
+      "documentsReady": 5,
+      "documentsTotal": 5,
+      "dataRetentionYears": 3,
+      "sharingExternal": false
+    }
+  ]
+}
